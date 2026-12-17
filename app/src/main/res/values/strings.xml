@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CasaDesk</string>
+    <string name="app_credits">CasaDesk v1 by EwinthRevenge</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_storage">Storage</string>
+    <string name="nav_nodes">Servers</string>
+    <string name="cd_server_hero">CasaOS home server cluster illustration</string>
+    <string name="cd_refresh">Refresh telemetry</string>
+    <string name="cd_add_server">Add CasaOS server</string>
+    <string name="cd_settings">Monitor settings</string>
+    <string name="cd_app_icon">Container app icon</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+</resources>

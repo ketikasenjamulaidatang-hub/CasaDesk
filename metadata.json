@@ -1,0 +1,6 @@
+{
+  "name": "CasaDesk",
+  "description": "CasaDesk v1 by EwinthRevenge — Monitor CasaOS home servers with live CPU, memory, network, storage, and Docker container management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
